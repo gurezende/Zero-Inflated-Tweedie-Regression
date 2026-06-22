@@ -1,6 +1,8 @@
 # Zero-Inflated-Tweedie-Regression
 Predicting insurance claims with skewed, zero-inflated data using advanced regression models.
 
+![](Gemini_Generated_Image_p2smljp2smljp2sm.png)
+
 ## Project Overview
 This notebook explores various regression models to predict ClaimAmount in an insurance dataset, which is characterized by a high number of zero claims and a heavily skewed distribution for non-zero claims. The goal is to compare traditional Ordinary Least Squares (OLS) models against specialized Generalized Linear Models (GLMs) like Tweedie Regression and a Zero-Inflated model, which are better suited for such data.
 
